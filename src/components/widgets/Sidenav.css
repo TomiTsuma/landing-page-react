@@ -1,0 +1,148 @@
+.sidenav {
+  width: 340px;
+  min-width: 260px;
+  background: #f4f8fd;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 0 0 2rem 0;
+  box-shadow: 0 0 24px 0 rgba(0,0,0,0.04);
+  font-family: 'Inter', Arial, sans-serif;
+}
+.sidenav-header {
+  display: flex;
+  align-items: center;
+  padding: 1.5rem 2rem 1rem 2rem;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #2a6be9;
+  letter-spacing: 2px;
+}
+.menu-btn {
+  background: none;
+  border: none;
+  margin-right: 1rem;
+  cursor: pointer;
+}
+.menu-icon {
+  display: inline-block;
+  width: 32px;
+  height: 32px;
+  background: url('data:image/svg+xml;utf8,<svg fill="%23333" viewBox="0 0 24 24" width="32" height="32" xmlns="http://www.w3.org/2000/svg"><rect y="4" width="24" height="2"/><rect y="11" width="24" height="2"/><rect y="18" width="24" height="2"/></svg>') no-repeat center center;
+}
+.logo {
+  color: #2a6be9;
+  font-weight: 700;
+  font-size: 2rem;
+  letter-spacing: 2px;
+}
+.sidenav-nav {
+  flex: 1;
+  padding: 0 2rem;
+}
+.nav-section {
+  margin-bottom: 2rem;
+}
+.nav-title {
+  display: flex;
+  align-items: center;
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #4a5874;
+  cursor: pointer;
+  margin-bottom: 0.5rem;
+}
+.icon {
+  margin-right: 0.7rem;
+  font-size: 1.3rem;
+}
+.dashboard-icon::before {
+  content: '\1F4CA'; /* Pie chart emoji */
+  font-size: 1.3rem;
+}
+.custom-dashboard-icon::before {
+  content: '\1F4C8'; /* Chart increasing emoji */
+  font-size: 1.3rem;
+}
+.chevron {
+  margin-left: auto;
+  transition: transform 0.2s;
+}
+.chevron.open {
+  transform: rotate(90deg);
+}
+.nav-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 0 2.2rem;
+}
+.nav-item {
+  padding: 0.7rem 0;
+  font-size: 1.1rem;
+  color: #6c7a98;
+  cursor: pointer;
+  transition: color 0.2s, font-weight 0.2s;
+}
+.nav-item.active {
+  color: #2a6be9;
+  font-weight: 700;
+}
+.sidenav-card {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 2px 16px 0 rgba(42,107,233,0.08);
+  padding: 2rem 1.2rem 1.5rem 1.2rem;
+  margin-top: 1.5rem;
+  position: relative;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.close-btn {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: none;
+  border: none;
+  font-size: 2rem;
+  color: #b3b3b3;
+  cursor: pointer;
+}
+.card-illustration {
+  margin-bottom: 1.2rem;
+}
+.card-message {
+  font-size: 1.1rem;
+  color: #4a5874;
+  margin-bottom: 1.2rem;
+}
+.logo-inline {
+  color: #2a6be9;
+  font-weight: 700;
+}
+.schedule-btn {
+  background: #2a6be9;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.8rem 2.2rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 2px 8px 0 rgba(42,107,233,0.08);
+  transition: background 0.2s;
+}
+.schedule-btn:hover {
+  background: #1a4db3;
+}
+@media (max-width: 600px) {
+  .sidenav {
+    width: 100vw;
+    min-width: 0;
+    padding: 0;
+  }
+  .sidenav-header, .sidenav-nav {
+    padding: 1rem;
+  }
+}
